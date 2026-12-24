@@ -1,0 +1,9 @@
+model,metric,value
+decision_tree,training_accuracy,1.0
+decision_tree,test_accuracy,0.7223423502934557
+random_forest,training_accuracy,0.9812569742590737
+random_forest,test_accuracy,0.800582498565818
+tuned_random_forest,test_accuracy,0.80782
+tuned_random_forest,cv_accuracy,0.80327
+tuned_random_forest,oob_score,0.8050422711024531
+tuned_random_forest,rain_recall,0.2762073027090695
